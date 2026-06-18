@@ -23,7 +23,7 @@ El objetivo principal fue analizar la distribución de edades y salarios de los 
 
 ## Dataset
 
-El conjunto de datos contiene información de aproximadamente 100 empleados y las siguientes variables:
+El conjunto de datos contiene información de 100 empleados y las siguientes variables:
 
 * `id` → identificador único del empleado
 * `nombre` → nombre del empleado
