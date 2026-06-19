@@ -1,0 +1,101 @@
+﻿id,nombre,edad,salario,departamento
+68,Abundio Fernández,31,54000.0,Ventas
+52,Adrián Lorenzo,28,48500.0,IT
+38,Amparo León,33,57500.0,IT
+3,Ana Martínez,35,62000.0,Recursos Humanos
+98,Anacleto Campos,38,63000.0,Desconocido
+88,Anacleto Rubio,32,54500.0,IT
+25,Andrés Iglesias,31,55500.0,IT
+57,Angustias Ramos,32,55500.0,Recursos Humanos
+94,Aniceto Cabrera,27,45000.0,Recursos Humanos
+81,Anselmo Torres,29,49500.0,Recursos Humanos
+15,Antonio Ramírez,42,71000.0,Ventas
+87,Asunción Iglesias,37,62000.0,Recursos Humanos
+97,Asunción Serrano,26,53758.06451612903,Marketing
+63,Asunción Sánchez,34,58500.0,Recursos Humanos
+60,Aurelio Giménez,28,47500.0,Desconocido
+75,Bautista Ruiz,30,52000.0,Recursos Humanos
+30,Beatriz Vega,28,49500.0,Desconocido
+74,Caridad Jiménez,35,59500.0,IT
+4,Carlos Rodríguez,29,48000.0,Ventas
+12,Carmen Jiménez,29,52000.0,Recursos Humanos
+77,Casimiro Ramírez,38,64000.0,Ventas
+62,Celestino Vázquez,26,45500.0,Marketing
+69,Concepción Santos,28,48000.0,Recursos Humanos
+51,Consuelo Parra,33,56000.0,Recursos Humanos
+18,Cristina Delgado,27,50000.0,Marketing
+66,Cándido Martínez,39,53758.06451612903,Marketing
+54,César Hidalgo,30,51000.0,Desconocido
+11,Diego Herrera,33,59000.0,Ventas
+55,Dolores Caballero,27,46500.0,Ventas
+58,Eduardo Diez,29,50500.0,Marketing
+8,Elena Morales,31,58000.0,Desconocido
+31,Emilio Gil,40,68000.0,Marketing
+44,Encarna Domínguez,30,52000.0,Recursos Humanos
+46,Esperanza Cruz,38,65000.0,Ventas
+48,Esteban Ferrer,34,58000.0,Desconocido
+90,Evaristo Sanz,31,52500.0,Ventas
+33,Fernando Aguilar,34,59500.0,Recursos Humanos
+73,Fidel Herrera,27,46000.0,Desconocido
+79,Florencio Ortega,28,47000.0,IT
+13,Francisco Ruiz,36,53758.06451612903,IT
+36,Gloria Campos,37,64500.0,Desconocido
+41,Gonzalo Rojas,35,60000.0,Ventas
+86,Hermenegildo Mendoza,26,44000.0,Ventas
+96,Hermenegildo Molina,30,50000.0,IT
+53,Inmaculada Santos,36,62500.0,Marketing
+10,Isabel Vargas,34,53758.06451612903,Marketing
+35,Iván Serrano,25,45500.0,Marketing
+17,Javier Ortega,31,56000.0,IT
+27,Jorge Marín,27,47500.0,Marketing
+0,Juan Pérez,25,45000.0,Ventas
+50,Julián Soler,26,45000.0,Ventas
+6,Laura Fernández,26,51000.0,IT
+64,Leandro García,30,52500.0,Ventas
+16,Lucía Castillo,25,47000.0,Desconocido
+19,Manuel Torres,39,64000.0,Recursos Humanos
+1,María García,32,55000.0,Marketing
+7,Miguel Santos,38,53758.06451612903,Ventas
+93,Milagros Gil,33,56000.0,Marketing
+59,Milagros Lozano,31,53500.0,Ventas
+82,Milagros Romero,33,55500.0,Ventas
+49,Montserrat Mora,31,54500.0,Marketing
+26,Mónica Rubio,29,50500.0,Recursos Humanos
+20,Natalia Romero,33,57000.0,Ventas
+45,Nicolás Méndez,27,47000.0,Marketing
+76,Nieves Flores,26,45000.0,Marketing
+40,Nuria Cortés,28,48000.0,Marketing
+56,Pablo Martín,35,59000.0,IT
+14,Patricia Flores,28,49000.0,Marketing
+2,Pedro López,28,53758.06451612903,IT
+34,Pilar Molina,30,53000.0,IT
+83,Policarpo Navarro,27,45500.0,IT
+67,Presentación Rodríguez,33,56500.0,Desconocido
+61,Purificación Muñoz,37,63500.0,IT
+91,Purificación Peña,28,46500.0,Desconocido
+47,Raquel Bravo,29,49000.0,IT
+23,Raúl Prieto,28,51500.0,Ventas
+78,Remedios Castillo,31,53000.0,Desconocido
+42,Remedios Vila,26,46000.0,Desconocido
+9,Roberto Silva,27,46000.0,IT
+32,Rocío Cabrera,26,46500.0,Ventas
+37,Rubén Santana,29,50000.0,Ventas
+80,Sagrario Delgado,34,57000.0,Marketing
+70,Saturnino Morales,36,61500.0,IT
+39,Sergio Pascual,31,54000.0,Recursos Humanos
+24,Silvia Mendoza,35,61000.0,Desconocido
+95,Socorro Aguilar,35,58000.0,Ventas
+85,Socorro Prieto,30,51500.0,Desconocido
+92,Telesforo Vega,36,61000.0,IT
+28,Teresa Sanz,36,63000.0,Ventas
+43,Tomás Gallego,32,55000.0,IT
+22,Valeria Guerrero,30,53758.06451612903,Marketing
+89,Virtudes Marín,29,49000.0,Marketing
+99,Virtudes Santana,31,53500.0,Ventas
+72,Virtudes Vargas,32,55000.0,Ventas
+65,Visitación López,25,44500.0,IT
+29,Álvaro Peña,32,56500.0,IT
+21,Óscar Navarro,26,48500.0,IT
+5,,41,67000.0,Marketing
+71,,29,50000.0,Marketing
+84,,35,60500.0,Marketing
